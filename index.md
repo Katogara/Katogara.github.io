@@ -1,4 +1,4 @@
-# アプリのサポート / App Support
+# Katogara Apps アプリのサポート / App Support
 
 ## いびきアラーム / Snore Alarm
 - [プライバシーポリシー / Privacy Policy](snorealarm/privacy.html)
