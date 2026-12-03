@@ -1,6 +1,6 @@
 # いびきアラーム プライバシーポリシー / Snore Alarm Privacy Policy
 
-最終更新: 2026年11月26日 / Last updated: November 26, 2026
+最終更新: 2026年12月3日 / Last updated: December 3, 2026
 
 [English follows Japanese.](#english)
 
@@ -26,6 +26,9 @@
 
 ### このポリシーの変更
 - 変更するときは、このページを書き換え、上の最終更新の日付を改めます。
+
+### 運営者
+- Katogara Apps (カトガラ アップス)
 
 ### お問い合わせ
 - [GitHub の Issues](https://github.com/Katogara/Katogara.github.io/issues) にお寄せください。
@@ -53,6 +56,9 @@ Snore Alarm ("the app") does not send any of your information off your device. T
 
 ### Changes to this policy
 - If this policy changes, this page will be updated along with the "Last updated" date above.
+
+### Operator
+- Katogara Apps
 
 ### Contact
 - Please use [GitHub Issues](https://github.com/Katogara/Katogara.github.io/issues).
